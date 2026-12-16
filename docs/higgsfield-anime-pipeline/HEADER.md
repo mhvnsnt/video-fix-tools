@@ -18,4 +18,4 @@ Class reminder:
 - **2D + 3D** — use both routes, as two separate versions of the show.
   Never merge them unless the owner says to merge them.
 
-Classification note (2026-12-16, from actual README/tree): Desc: tools for fixing AI-generated video back to 2D cartoon style; root ai-body-replace/. This pack feeds it: Kling/Wan drafts -> video-fix pass -> Grease Pencil cleanup.
+Classification note (2026-12-16, from actual README/tree): Pack update: TOOLS_AND_ACCOUNTS registry + STANDING_RULES added 2026-12-16.
